@@ -16,9 +16,9 @@ $ cd nasihati
 $ npm install
 ```
 
-Next, you can create a configuration file. A sample is provided, simply copy and rename it:
+We have create a script for you to add configuration file. Simply run this:
 ```
-$ cp config.sample.js config.js
+$ npm run configure
 ```
 
 ## Database
